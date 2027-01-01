@@ -80,6 +80,10 @@ Every change to `main` is tested and published on its own. In your own copy, fir
 
 The plants, customers, weather, rates and contracts are made up. The electrical model is an approximation for understanding and testing, not for sizing an installation. The CO₂ factor (0.16 kg/kWh) and the minimum availability (97%) are assumptions found in `src/sim/contracts.ts`. It does not connect to real inverters yet.
 
+## Contributing and security
+
+Every change goes through a pull request with automatic checks: commit messages, versions, secrets, vulnerable packages and code analysis. [CONTRIBUTING.md](CONTRIBUTING.md) explains the rules and [SECURITY.md](SECURITY.md) how to report a vulnerability.
+
 ## Roadmap
 
 - Read real data with the [backend of the first version](https://github.com/anidroid1184/Hackaton/tree/main/backend), which already translates manufacturer formats.
